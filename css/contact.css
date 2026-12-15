@@ -275,66 +275,6 @@ body {
     }
 }
 
-
-/* Small mobile screen */
-@media screen and (max-width: 480px) {
-
-    .header ul {
-        gap: 10px;
-        padding: 10px 5px;
-    }
-
-    .header ul li a {
-        font-size: 12px;
-    }
-
-    .contact-section {
-        padding: 20px 10px;
-        gap: 20px;
-    }
-
-    #contact-me h1 {
-        font-size: 23px;
-    }
-
-    #contact-me p {
-        font-size: 14px;
-    }
-
-    #contact-me img {
-        width: 22px;
-        height: 22px;
-    }
-
-    #contact-me span,
-    #contact-me samp {
-        font-size: 12px;
-    }
-
-    .contact-section form {
-        padding: 15px 10px;
-    }
-
-    .contact-section form input,
-    .contact-section form textarea {
-        padding: 10px;
-        font-size: 13px;
-    }
-
-    .contact-section form button {
-        padding: 10px;
-        font-size: 13px;
-    }
-
-    .my-footer {
-        padding: 6px 3px;
-    }
-
-    .contact-links {
-        gap: 10px;
-    }
-
-    .contact-links a {
-        font-size: 11px;
-    }
+#send_message:hover{
+    background-color: greenyellow;
 }
