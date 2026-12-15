@@ -1,0 +1,332 @@
+*{
+    max-width: 100%;
+    height: auto;
+    
+}
+body {
+    padding-bottom: 80px;
+}
+.header {
+    background-color:black;
+    width: 100%;
+    padding: 15px 0;
+
+    
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+
+.header ul {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    list-style: none;
+    margin: 0;
+    padding: 10px 3%;
+}
+
+
+.header h1 {
+    color: #38bdf8;
+    font-size: 25px;
+    margin: 0;
+    white-space: nowrap;
+}
+
+
+.header ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.header ul li a:hover {
+    color: #38bdf8;
+}
+
+
+@media (max-width: 900px) {
+    .header ul {
+        flex-wrap: wrap;
+        gap: 20px;
+        justify-content: center;
+    }
+
+    .header ul li:first-child {
+        width: 100%;
+        text-align: center;
+    }
+}
+
+@media (max-width: 500px) {
+    .header ul {
+        gap: 15px;
+    }
+
+    .header h1 {
+        font-size: 22px;
+    }
+
+    .header ul li a {
+        font-size: 14px;
+    }
+
+
+  }
+  #see_achivement{
+    TEXT-ALIGN: center;
+  }
+    .my_achivement{
+    display: flex;
+    gap: 100px;
+    position: relative;
+    top: 20px;
+    text-align: center;
+}
+.my-footer {
+    background-color: #101827;
+    color: white;
+    padding: 15px;
+    width: 100%;
+
+
+    position: fixed;
+    bottom: 0;
+    left: 0;
+}
+
+.my-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    
+}
+
+
+.footer-brand {
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+}
+
+
+.brand-mark {
+    background-color: skyblue;
+    color: black;
+    padding: 5px;
+}
+
+
+.my-footer p {
+    font-size: 14px;
+}
+
+
+.contact-links {
+    display: flex;
+    gap: 20px;
+}
+
+
+.contact-links a {
+    color: skyblue !important;
+    text-decoration: none;
+}
+
+
+.contact-links a:hover {
+    color: white !important;
+}
+/*the  following is the  media  query  for the footer of the  about page */
+
+@media screen and (max-width: 768px) {
+
+    
+    .my-footer {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        padding: 8px 5px;
+        gap: 5px;
+        height: auto;
+    }
+
+    
+    .footer-brand {
+        display: none;
+    }
+
+    
+    .my-footer p {
+        display: none;
+    }
+
+
+    .contact-links {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .contact-links a {
+        font-size: 13px;
+    }
+
+    
+    .home {
+        height: auto;
+        min-height: 75vh;
+        padding-bottom: 20px;
+    }
+
+}
+/* =====================================
+   TABLET RESPONSIVE DESIGN
+   ===================================== */
+
+@media screen and (max-width: 768px) {
+    .header {
+        position: relative;
+        width: 100%;
+    }
+
+    .header ul {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        gap: 15px;
+        padding: 15px 10px;
+    }
+
+    .header ul li a {
+        font-size: 14px;
+    }
+
+
+
+    #see_achivement {
+        text-align: center;
+        padding: 25px 15px;
+    }
+
+    #see_achivement h1 {
+        font-size: 28px;
+    }
+
+    #see_achivement p {
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+
+    
+    .my_achivement {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+        padding: 20px 15px;
+        height: auto;
+    }
+    .my_achivement div {
+        text-align: center;
+        padding: 15px;
+        height: auto;
+    }
+    .my_achivement img {
+        width: 50px;
+        height: 50px;
+    }
+
+    
+    .my_achivement p {
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+    .my_achivement b {
+        font-size: 17px;
+    }
+
+    
+    .my_achivement details {
+        margin-top: 10px;
+    }
+
+    .my_achivement details a {
+        font-size: 14px;
+    }
+    
+    
+}
+/* SMALL MOBILE RESPONSIVE DESIGN*/
+
+@media screen and (max-width: 480px) {
+    .header ul {
+        gap: 10px;
+        padding: 10px 5px;
+    }
+    .header ul li a {
+        font-size: 12px;
+    }
+    #see_achivement {
+        padding: 20px 10px;
+    }
+
+    #see_achivement h1 {
+        font-size: 23px;
+    }
+
+    #see_achivement p {
+        font-size: 13px;
+        line-height: 1.6;
+    }
+    .my_achivement {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 15px;
+        padding: 15px 10px;
+    }
+
+    .my_achivement div {
+        padding: 15px 10px;
+    }
+
+    .my_achivement img {
+        width: 40px;
+        height: 40px;
+    }
+
+    .my_achivement p {
+        font-size: 13px;
+        line-height: 1.6;
+    }
+
+    .my_achivement b {
+        font-size: 15px;
+    }
+
+    .my_achivement details a {
+        font-size: 13px;
+    }
+    .my-footer {
+        padding: 6px 3px;
+    }
+
+    .contact-links {
+        gap: 10px;
+    }
+
+    .contact-links a {
+        font-size: 11px;
+    }
+
+}
+

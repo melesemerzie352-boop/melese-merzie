@@ -1,0 +1,198 @@
+*{
+    max-width: 100%;
+    height: auto;
+}
+body {
+    padding-bottom: 80px;
+}
+.header {
+    background-color:black;
+    width: 100%;
+    padding: 15px 0;
+
+    
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+.header ul {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    list-style: none;
+    margin: 0;
+    padding: 10px 3%;
+}
+.header h1 {
+    color: #38bdf8;
+    font-size: 25px;
+    margin: 0;
+    white-space: nowrap;
+}
+.header ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+.header ul li a:hover {
+    color: #38bdf8;
+}
+@media (max-width: 900px) {
+    .header ul {
+        flex-wrap: wrap;
+        gap: 20px;
+        justify-content: center;
+    }
+    .header ul li:first-child {
+        width: 100%;
+        text-align: center;
+    }
+}
+@media (max-width: 500px) {
+    .header ul {
+        gap: 15px;
+    }
+
+    .header h1 {
+        font-size: 22px;
+    }
+
+    .header ul li a {
+        font-size: 14px;
+    }
+}
+.all_skills{
+    display: flex;
+    gap: 200px;
+    text-align: center;
+}
+
+.my-footer {
+    background-color: #101827;
+    color: white;
+    padding: 15px;
+    width: 100%;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+}
+
+.my-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.footer-brand {
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+}
+.brand-mark {
+    background-color: skyblue;
+    color: black;
+    padding: 5px;
+}
+
+
+.my-footer p {
+    font-size: 14px;
+}
+
+
+.contact-links {
+    display: flex;
+    gap: 20px;
+}
+
+
+.contact-links a {
+    color: skyblue !important;
+    text-decoration: none;
+}
+
+
+.contact-links a:hover {
+    color: white !important;
+}
+@media (max-width: 768px) {
+    .all_skills {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+        text-align: center;
+    }
+
+    .all_skills img {
+        width: 80px;
+        height: 80px;
+        object-fit: contain;
+    }
+
+    .all_skills ul {
+        padding-left: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .all_skills {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .all_skills img {
+        width: 60px;
+        height: 60px;
+    }
+}
+/*the  following is the  media  query  for the footer of the  skill page */
+
+@media screen and (max-width: 768px) {
+
+    
+    .my-footer {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        padding: 8px 5px;
+        gap: 5px;
+        height: auto;
+    }
+
+    
+    .footer-brand {
+        display: none;
+    }
+
+    
+    .my-footer p {
+        display: none;
+    }
+
+
+    .contact-links {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .contact-links a {
+        font-size: 13px;
+    }
+
+    
+    .home {
+        height: auto;
+        min-height: 75vh;
+        padding-bottom: 20px;
+    }
+
+}
+
+
+
+

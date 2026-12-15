@@ -1,0 +1,340 @@
+*{
+    max-width: 100%;
+    height: auto;
+    color: white;
+    background-color: #333;
+}
+body {
+    padding-bottom: 80px;
+}
+.header {
+
+    width: 100%;
+    padding: 15px 0;
+
+    
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+
+.header ul {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    list-style: none;
+    margin: 0;
+    padding: 10px 3%;
+}
+
+
+.header h1 {
+    color: #38bdf8;
+    font-size: 25px;
+    margin: 0;
+    white-space: nowrap;
+}
+
+
+.header ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.header ul li a:hover {
+    color: #38bdf8;
+}
+
+
+@media (max-width: 900px) {
+    .header ul {
+        flex-wrap: wrap;
+        gap: 20px;
+        justify-content: center;
+    }
+
+    .header ul li:first-child {
+        width: 100%;
+        text-align: center;
+    }
+}
+
+@media (max-width: 500px) {
+    .header ul {
+        gap: 15px;
+    }
+
+    .header h1 {
+        font-size: 22px;
+    }
+
+    .header ul li a {
+        font-size: 14px;
+    }
+}
+
+
+
+
+.contact-section{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+
+    gap: 200px;
+    padding: 20px;
+    left: 20px;
+}
+#contact-me{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+    font-weight: 50px;
+}
+.my-footer {
+    background-color: black;
+    color: white;
+    padding: 15px;
+    width: 100%;
+
+
+    position: fixed;
+    bottom: 0;
+    left: 0;
+}
+
+.my-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+
+.footer-brand {
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+}
+
+
+.brand-mark {
+    background-color: skyblue;
+    color :white;
+    padding: 5px;
+}
+
+
+.my-footer p {
+    font-size: 14px;
+}
+
+
+.contact-links {
+    display: flex;
+    gap: 20px;
+}
+
+
+.contact-links a {
+    color: skyblue !important;
+    text-decoration: none;
+}
+
+
+.contact-links a:hover {
+    color: white !important;
+}
+
+
+/* Tablet screen */
+@media screen and (max-width: 768px) {
+
+    /* Header */
+    .header {
+        position: relative;
+        width: 100%;
+    }
+
+    .header ul {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        gap: 15px;
+        padding: 15px 10px;
+    }
+
+    .header ul li a {
+        font-size: 14px;
+    }
+
+    /* Main contact section */
+    .contact-section {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 25px;
+        width: 100%;
+        height: auto;
+        padding: 25px 15px;
+    }
+
+    #contact-me {
+        width: 100%;
+        text-align: center;
+    }
+
+    #contact-me h1 {
+        font-size: 28px;
+    }
+
+    #contact-me p {
+        font-size: 16px;
+    }
+
+    #contact-me img {
+        width: 25px;
+        height: 25px;
+        vertical-align: middle;
+    }
+
+    #contact-me span,
+    #contact-me samp {
+        font-size: 14px;
+        overflow-wrap: anywhere;
+    }
+
+    /* Contact form */
+    .contact-section form {
+        width: 100%;
+        max-width: 450px;
+        padding: 20px;
+    }
+
+    .contact-section form label {
+        display: block;
+        margin-bottom: 7px;
+        font-size: 14px;
+    }
+
+    .contact-section form input,
+    .contact-section form textarea {
+        width: 100%;
+        padding: 12px;
+        box-sizing: border-box;
+        font-size: 14px;
+        margin-bottom: 12px;
+    }
+
+    .contact-section form textarea {
+        min-height: 120px;
+        resize: vertical;
+    }
+
+    .contact-section form button {
+        width: 100%;
+        padding: 12px;
+        font-size: 15px;
+    }
+
+    /* Footer */
+    .my-footer {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+        padding: 8px 5px;
+        gap: 5px;
+        height: auto;
+    }
+
+    .footer-brand,
+    .my-footer p {
+        display: none;
+    }
+
+    .contact-links {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .contact-links a {
+        font-size: 13px;
+    }
+}
+
+
+/* Small mobile screen */
+@media screen and (max-width: 480px) {
+
+    .header ul {
+        gap: 10px;
+        padding: 10px 5px;
+    }
+
+    .header ul li a {
+        font-size: 12px;
+    }
+
+    .contact-section {
+        padding: 20px 10px;
+        gap: 20px;
+    }
+
+    #contact-me h1 {
+        font-size: 23px;
+    }
+
+    #contact-me p {
+        font-size: 14px;
+    }
+
+    #contact-me img {
+        width: 22px;
+        height: 22px;
+    }
+
+    #contact-me span,
+    #contact-me samp {
+        font-size: 12px;
+    }
+
+    .contact-section form {
+        padding: 15px 10px;
+    }
+
+    .contact-section form input,
+    .contact-section form textarea {
+        padding: 10px;
+        font-size: 13px;
+    }
+
+    .contact-section form button {
+        padding: 10px;
+        font-size: 13px;
+    }
+
+    .my-footer {
+        padding: 6px 3px;
+    }
+
+    .contact-links {
+        gap: 10px;
+    }
+
+    .contact-links a {
+        font-size: 11px;
+    }
+}

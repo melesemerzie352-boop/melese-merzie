@@ -1,0 +1,335 @@
+
+    .header {
+    background-color:black;
+    width: 100%;
+    padding: 15px 0;
+
+    
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+
+.header ul {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    list-style: none;
+    margin: 0;
+    padding: 10px 3%;
+}
+
+
+.header h1 {
+    color: #38bdf8;
+    font-size: 25px;
+    margin: 0;
+    white-space: nowrap;
+}
+
+
+.header ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.header ul li a:hover {
+    color: #38bdf8;
+}
+
+
+@media (max-width: 900px) {
+    .header ul {
+        flex-wrap: wrap;
+        gap: 20px;
+        justify-content: center;
+    }
+
+    .header ul li:first-child {
+        width: 100%;
+        text-align: center;
+    }
+}
+
+@media (max-width: 500px) {
+    .header ul {
+        gap: 15px;
+    }
+
+    .header h1 {
+        font-size: 22px;
+    }
+
+    .header ul li a {
+        font-size: 14px;
+    }
+}
+
+.home {
+    display: flex;
+    gap: 50px;
+    top:auto;
+    height: 100vh;
+    position: relative;
+    left: 10px;
+    top: -10pxpx;
+    text-align: center;
+}
+.home img{
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    margin-top: 20px;
+
+    margin-left: auto;
+    margin-right: auto;
+    
+}
+
+
+.view a,.contact a {
+    display: inline-block;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+.buttons {
+    display: flex;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.view a {
+    background-color: #007bff;
+    color: white;
+}
+
+.contact a :hover{
+    background-color: black;
+    color: #007bff;
+    border: 2px solid #007bff;
+}
+
+.view a:hover,
+.contact a:hover {
+    opacity: 0.8;
+}
+
+
+
+.cv-button {
+    
+    background-color: #2563eb;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.cv-button:hover {
+    background-color: #1e40af;
+}
+.cv-button img {
+    margin-left: 10px;
+    vertical-align: middle;
+    width: 20px;
+    height: 15px;
+}
+.my-footer {
+    background-color: #101827;
+    color: white;
+    padding: 15px;
+    width: 100%;
+
+
+    position: fixed;
+    bottom: 0;
+    left: 0;
+}
+
+.my-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+
+.footer-brand {
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+}
+
+
+.brand-mark {
+    background-color: skyblue;
+    color: black;
+    padding: 5px;
+}
+
+
+.my-footer p {
+    font-size: 14px;
+}
+
+
+.contact-links {
+    display: flex;
+    gap: 20px;
+}
+
+
+.contact-links a {
+    color: skyblue !important;
+    text-decoration: none;
+}
+
+
+.contact-links a:hover {
+    color: white !important;
+}
+
+
+/*the  following  is the media query code  for the  target of it should be  responsive  for  many devices  such as mobile and the  tablate*/
+@media screen and (max-width: 768px) {
+
+    
+    .home {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        height: auto;
+        padding: 30px 15px;
+        gap: 25px;
+    }
+
+
+    .home img {
+        width: 220px;
+        height: 220px;
+        margin: 0 auto;
+    }
+
+
+    .home h1 {
+        font-size: 27px;
+    }
+
+    .home h3 {
+        font-size: 18px;
+    }
+
+    .home h4 {
+        font-size: 16px;
+    }
+
+
+    .home p {
+        font-size: 14px;
+        line-height: 1.6;
+        padding: 0 10px;
+    }
+
+
+    .buttons {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .buttons a {
+        width: 200px;
+        text-align: center;
+    }
+.cv-button {
+        height: 30px !important;
+        text-align: center;
+    }
+    
+.cv-button img {
+        margin-left: 5px;
+        vertical-align: middle;
+        width: 20px;
+        height: 20px;
+    }
+
+
+
+    
+    .my-footer {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        padding: 8px 5px;
+        gap: 5px;
+        height: auto;
+    }
+
+
+    .footer-brand {
+        display: none;
+    }
+
+    
+    .my-footer p {
+        display: none;
+    }
+
+    
+    .contact-links {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .contact-links a {
+        font-size: 13px;
+    }
+
+    .home {
+        height: auto;
+        min-height: 75vh;
+        padding-bottom: 20px;
+    }
+
+
+}
+
+@media screen and (max-width: 480px) {
+
+    .home img {
+        width: 180px;
+        height: 180px;
+    }
+
+    .home h1 {
+        font-size: 23px;
+    }
+
+    .home p {
+        font-size: 13px;
+    }
+
+    .buttons a {
+        width: 180px;
+        padding: 10px;
+    }
+
+    .contact-links {
+        gap: 10px;
+    }
+ 
+}
+
