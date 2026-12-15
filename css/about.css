@@ -141,7 +141,7 @@ font-weight: 200;
 .contact-links a:hover {
     color: white !important;
 }
- /*the  header   media query  */
+ /*   even if we are not learned  from our course it is amust to included the  header   media query  */
 
 @media (max-width: 900px) {
     .header ul {

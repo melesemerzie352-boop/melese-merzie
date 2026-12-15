@@ -48,7 +48,7 @@ body {
 .header ul li a:hover {
     color: #38bdf8;
 }
-
+/*media queary for the  header  in order to responsive for different devise */
 
 @media (max-width: 900px) {
     .header ul {
@@ -176,7 +176,7 @@ body {
         font-size: 14px;
     }
 
-    /* Main contact section */
+    
     .contact-section {
         display: flex;
         flex-direction: column;
@@ -212,7 +212,7 @@ body {
         overflow-wrap: anywhere;
     }
 
-    /* Contact form */
+    
     .contact-section form {
         width: 100%;
         max-width: 450px;
@@ -245,7 +245,7 @@ body {
         font-size: 15px;
     }
 
-    /* Footer */
+    
     .my-footer {
         display: flex;
         flex-direction: row;
