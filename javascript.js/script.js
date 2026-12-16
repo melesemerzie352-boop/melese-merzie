@@ -5,7 +5,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
     const form = document.querySelector("form");
 
-    // Create a message area
+
     const result = document.createElement("div");
     result.style.color = "white";
     result.style.padding = "15px";
@@ -29,21 +29,21 @@ document.addEventListener("DOMContentLoaded", function () {
 
         let errors = [];
 
-        // Validate name
+    
         if (name === "") {
             errors.push("Your name is required.");
         } else if (!/^[a-zA-Z\s]+$/.test(name)) {
             errors.push("Your name must contain letters only.");
         }
 
-        // Validate father name
+    
         if (fatherName === "") {
             errors.push("Your father name is required.");
         } else if (!/^[a-zA-Z\s]+$/.test(fatherName)) {
             errors.push("Father name must contain letters only.");
         }
 
-        // Validate email
+        
         const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
         if (email === "") {
@@ -52,14 +52,14 @@ document.addEventListener("DOMContentLoaded", function () {
             errors.push("Please enter a valid email address.");
         }
 
-        // Validate message
+    
         if (message === "") {
             errors.push("Please enter your message.");
         } else if (message.length < 10) {
             errors.push("Message must contain at least 10 characters.");
         }
 
-        // Display errors
+    
         result.style.display = "block";
 
         if (errors.length > 0) {
