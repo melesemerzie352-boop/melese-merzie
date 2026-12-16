@@ -154,10 +154,10 @@ body {
 }
 
 
-/* Tablet screen */
+/* the media query for smaller devices*/
 @media screen and (max-width: 768px) {
 
-    /* Header */
+    
     .header {
         position: relative;
         width: 100%;

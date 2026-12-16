@@ -306,9 +306,11 @@
 
 
 }
-#contact_me:hover{
+
+#contact_me{
     background-color: red;
 }
+
 @media screen and (max-width: 480px) {
 
     .home img {

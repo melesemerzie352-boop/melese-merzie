@@ -15,6 +15,7 @@ body {
     top: 0;
     z-index: 1000;
 }
+
 .header ul {
     display: flex;
     align-items: center;
@@ -63,12 +64,17 @@ body {
         font-size: 14px;
     }
 }
+#skills_s{
+    text-align: center;
+}
 .all_skills{
     display: flex;
     gap: 200px;
     text-align: center;
 }
-
+.all_skills ul li {
+list-style-type: style circle;;
+}
 .my-footer {
     background-color: #101827;
     color: white;
