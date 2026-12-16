@@ -76,7 +76,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
             result.innerHTML =
                 "<strong>Success!</strong><br>" +
-                "All form inputs are valid.";
+                "your  message is successfully  deliverd .";
 
             form.reset();
 
